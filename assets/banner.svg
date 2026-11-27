@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="t d">
+  <title id="t">Tazky Ferliansyah</title>
+  <desc id="d">Informatics student, front-end enthusiast, learning by building</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#1B1F3B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C83FD"/>
+      <stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <circle cx="1060" cy="60" r="140" fill="#7C83FD" opacity="0.10"/>
+  <circle cx="1130" cy="230" r="90" fill="#5EEAD4" opacity="0.10"/>
+  <circle cx="930" cy="250" r="40" fill="#7C83FD" opacity="0.12"/>
+  <rect x="70" y="58" width="190" height="30" rx="15" fill="#7C83FD" opacity="0.18"/>
+  <text x="165" y="79" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" fill="#C7CBFF">Hey there, I'm</text>
+  <text x="70" y="158" font-family="'Segoe UI', Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF">Tazky Ferliansyah</text>
+  <rect x="70" y="176" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="70" y="220" font-family="'Segoe UI', Arial, sans-serif" font-size="24" fill="#A5B4FC">Informatics student · Front-end enthusiast · Learning by building</text>
+</svg>
