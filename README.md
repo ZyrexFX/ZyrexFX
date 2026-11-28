@@ -53,6 +53,11 @@ I'm still learning, and I pick things up best by building real projects, so that
 
 `TypeScript` &nbsp;·&nbsp; `Quiz game` &nbsp;·&nbsp; `ID / EN` &nbsp;·&nbsp; [Check it out →](https://github.com/ZyrexFX/flagmint)
 
+#### [sentiment-access-kai](https://github.com/ZyrexFX/sentimen-access-kai)
+
+> Sentiment analysis  Access by KAI using FastAPI, TF-IDF + LinearSVC, React for undergraduate thesis purposes.
+
+`Python` &nbsp;·&nbsp; `ML` &nbsp;·&nbsp; `fast-api` &nbsp;·&nbsp; [Check it out →](https://github.com/ZyrexFX/sentimen-access-kai)
 
 ---
 
@@ -66,6 +71,6 @@ Got an idea, a project to team up on, or just want to talk code or design? Feel 
 
 <div align="center">
 
-*Thanks for dropping by ✨*
+*Thanks for dropping by!*
 
 </div>
